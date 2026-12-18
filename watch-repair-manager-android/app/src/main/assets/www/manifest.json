@@ -1,0 +1,13 @@
+{
+  "name": "دفتر تعمیرات ساعت",
+  "short_name": "تعمیرات ساعت",
+  "description": "ثبت تعمیرات روزانه و محاسبه درآمد تعمیرکار ساعت",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f2",
+  "theme_color": "#152b27",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

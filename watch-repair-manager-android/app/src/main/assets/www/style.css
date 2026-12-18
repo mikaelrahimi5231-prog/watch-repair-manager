@@ -1,0 +1,24 @@
+:root{--bg:#f3f5f2;--card:#fff;--ink:#182522;--muted:#718079;--green:#176b52;--line:#e1e8e3;--red:#b33b35}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;padding:0 0 35px}
+header{background:#152b27;color:white;padding:22px 18px 26px;border-radius:0 0 24px 24px}
+header h1{font-size:21px;margin:0 0 6px}header p{margin:0;color:#c8d7d0;font-size:12px}
+main{max-width:650px;margin:auto;padding:14px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-8px}
+.stat,.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;box-shadow:0 3px 12px #10251b08}
+.stat small,.muted{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:22px;margin-top:8px;color:var(--green)}
+.panel{margin-top:13px}.panel h2{font-size:16px;margin:0 0 13px}
+label{display:block;font-size:12px;color:#59675f;margin:10px 0 6px}
+input,select{width:100%;border:1px solid #d8e1db;border-radius:10px;padding:12px;font:inherit;font-size:14px;background:white;color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{border:0;border-radius:11px;padding:12px 14px;font:inherit;font-size:13px;cursor:pointer}
+.primary{background:var(--green);color:white;width:100%;margin-top:14px;font-weight:bold}
+.secondary{background:#e8f1ec;color:#17563f}.danger{background:#fff0ee;color:var(--red)}
+.tabs{display:flex;gap:7px;margin:14px 0}.tabs button{flex:1;background:#e6ece8;color:#4b5b53}.tabs button.active{background:#176b52;color:white}
+.entry{border-top:1px solid var(--line);padding:12px 0}.entry:first-child{border:0}.entrytop{display:flex;justify-content:space-between;gap:8px}.entry strong{font-size:14px}.amount{font-weight:bold;color:var(--green);white-space:nowrap}
+.actions{display:flex;gap:7px;margin-top:9px}.actions button{padding:7px 10px;font-size:11px}
+.hidden{display:none!important}.total{font-size:20px;font-weight:bold;color:var(--green)}.empty{text-align:center;color:var(--muted);padding:20px;font-size:13px}
+.note{font-size:11px;color:var(--muted);line-height:1.8;margin-top:9px}
+#items .itemrow{display:grid;grid-template-columns:1fr 1fr auto;gap:7px;margin:7px 0;align-items:center}
+#items input{min-width:0;padding:10px 8px;font-size:12px}
+#items button{padding:8px;background:#fff0ee;color:var(--red)}
+footer{text-align:center;color:#89958e;font-size:10px;padding:18px}
