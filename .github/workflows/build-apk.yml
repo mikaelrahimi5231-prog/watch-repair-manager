@@ -3,11 +3,16 @@ name: Build Android APK
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Get source
+        uses: actions/checkout@v4
 
       - name: Setup Java
         uses: actions/setup-java@v4
@@ -26,3 +31,4 @@ jobs:
         with:
           name: Watch-Repair-APK
           path: watch-repair-manager-android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
